@@ -36,3 +36,4 @@ Tools: Icarus Verilog, GTKWave, Magic 8.3, NGSPICE, Yosys (WSL/Ubuntu); Vivado 2
 - **FPGA build:** `vivado -mode batch -source fpga/run_vivado.tcl -tclargs top_cla4 10.0`; the Pmod versions use `fpga/pmod/build_pmod.tcl`. Ready-made `.bit` files are in `fpga/bitfiles/`.
 - **FPGA pins:** `fpga/boolean_pins.xdc` (board) and `fpga/pmod/*.xdc` (Pmod headers)
 
+All layout drawing is done by Tcl scripts; no other language is used for the design flow.
