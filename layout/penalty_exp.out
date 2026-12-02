@@ -1,0 +1,5 @@
+A_baseline: sh3(to s7)=802.3 ps  c4_l=339.3 ps
+B_nand2g_replaces_inverter: sh3(to s7)=761.9 ps  c4_l=307.4 ps
+D_baseline_plus_qlo_flop_on_inverter: sh3(to s7)=811.9 ps  c4_l=347.2 ps
+C_nand2g_plus_qlo_flop_on_gate_output: sh3(to s7)=769.0 ps  c4_l=313.1 ps
+E_simd_mode0: sh3(to s7)=780.8 ps  c4_l=248.8 ps

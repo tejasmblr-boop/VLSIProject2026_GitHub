@@ -1,0 +1,24 @@
+
+5. Printing statistics.
+
+=== add8_baseline ===
+
+   Number of wires:                 22
+   Number of wire bits:             78
+   Number of public wires:          14
+   Number of public wire bits:      53
+   Number of ports:                  5
+   Number of port bits:             26
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 45
+     $scopeinfo                      2
+     IBUF                           17
+     LUT2                            1
+     LUT3                            5
+     LUT5                            4
+     LUT6                            5
+     MUXF7                           2
+     OBUF                            9
+

@@ -1,0 +1,5 @@
+cell aoi21 width 48 height 168 cols 3 empty 0
+pin C C 12 -12
+pin A A 24 -12
+pin B B 36 -12
+pin Y Y 24 60

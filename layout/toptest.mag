@@ -1,0 +1,15 @@
+magic
+tech scmos
+timestamp 1794563428
+<< checkpaint >>
+rect -73 -81 109 233
+rect 167 111 337 425
+use nand2  nand2_0
+timestamp 1794549257
+transform 1 0 0 0 1 0
+box -6 -14 42 166
+use inv_x2  inv_x2_0
+timestamp 1794549257
+transform 1 0 240 0 1 192
+box -6 -14 30 166
+<< end >>

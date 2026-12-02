@@ -1,0 +1,4 @@
+cell nor2_t width 36 height 168 cols 2 empty 0
+pin A A 12 -12
+pin B B 24 -12
+pin Y Y 24 60

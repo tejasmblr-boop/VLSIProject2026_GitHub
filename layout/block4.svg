@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 330" width="900" height="330" font-family="Times New Roman, serif" font-size="14">
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#111"/></marker></defs>
+<rect width="900" height="330" fill="white"/>
+<g fill="none" stroke="#111" stroke-width="1.5">
+<!-- input registers -->
+<rect x="130" y="40" width="70" height="60"/><rect x="130" y="125" width="70" height="60"/><rect x="130" y="210" width="70" height="60"/>
+<path d="M130 85 l10 5 l-10 5"/><path d="M130 170 l10 5 l-10 5"/><path d="M130 255 l10 5 l-10 5"/>
+<!-- adder box -->
+<rect x="260" y="30" width="400" height="250" stroke-dasharray="7 4"/>
+<rect x="280" y="115" width="110" height="80"/><rect x="415" y="115" width="110" height="80"/><rect x="550" y="115" width="95" height="80"/>
+<!-- output registers -->
+<rect x="710" y="70" width="70" height="60"/><rect x="710" y="190" width="70" height="60"/>
+<path d="M710 115 l10 5 l-10 5"/><path d="M710 235 l10 5 l-10 5"/>
+</g>
+<g fill="none" stroke="#111" stroke-width="1.5" marker-end="url(#ar)">
+<path d="M40 70 L130 70"/><path d="M40 155 L130 155"/><path d="M40 240 L130 240"/>
+<path d="M200 70 L230 70 L230 140 L280 140"/><path d="M200 155 L280 155"/><path d="M200 240 L230 240 L230 175 L280 175"/>
+<path d="M390 155 L415 155"/><path d="M525 155 L550 155"/>
+<path d="M645 140 L680 140 L680 100 L710 100"/><path d="M645 175 L680 175 L680 220 L710 220"/>
+<path d="M780 100 L850 100"/><path d="M780 220 L850 220"/>
+<path d="M335 195 L335 230 L720 230" stroke-dasharray="0"/>
+</g>
+<g fill="none" stroke="#111" stroke-width="1.2">
+<path d="M455 115 L455 80 L610 80 L610 115" marker-end="url(#ar)"/>
+<path d="M455 195 L455 250 L690 250" />
+</g>
+<g fill="#111" text-anchor="middle">
+<text x="165" y="76">D&#160;&#160;Q</text><text x="165" y="161">D&#160;&#160;Q</text><text x="165" y="246">D&#160;&#160;Q</text>
+<text x="745" y="106">D&#160;&#160;Q</text><text x="745" y="226">D&#160;&#160;Q</text>
+<text x="335" y="150">Propagate &amp;</text><text x="335" y="168">Generate</text><text x="335" y="186" font-size="12">(P/G)</text>
+<text x="470" y="150">Carry look-ahead</text><text x="470" y="168">(CLA)</text>
+<text x="597" y="150">Sum</text><text x="597" y="168">block</text>
+<text x="460" y="52" font-style="italic">4-bit carry look-ahead adder</text>
+<text x="85" y="62" font-style="italic">a</text><text x="85" y="147" font-style="italic">b</text><text x="80" y="232" font-style="italic">c</text><text x="88" y="238" font-size="10">in</text>
+<text x="880" y="92" font-style="italic">sum</text><text x="885" y="212" font-style="italic">c</text><text x="893" y="218" font-size="10">out</text>
+<text x="85" y="86" font-size="11">4-bit</text><text x="85" y="171" font-size="11">4-bit</text><text x="815" y="116" font-size="11">4-bit</text>
+<text x="548" y="75" font-size="12">P, G</text><text x="560" y="246" font-size="12">carries</text>
+<text x="470" y="326" text-anchor="middle" font-size="14">clock (f<tspan font-size="10" dy="3">clk</tspan>) to every register</text>
+</g>
+<g fill="none" stroke="#111" stroke-width="1.2">
+<path d="M165 285 L165 305 L330 305"/><path d="M745 285 L745 305 L610 305"/><path d="M165 270 L165 285"/><path d="M745 250 L745 285"/><path d="M165 185 L165 195" stroke="none"/>
+</g>
+</svg>

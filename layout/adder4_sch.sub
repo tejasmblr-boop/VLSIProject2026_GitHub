@@ -1,0 +1,61 @@
+.subckt adder4sch a0 a1 a2 a3 b0 b1 b2 b3 cin clk q0 q1 q2 q3 qc vdd
+Xfc cin clk c0 vdd tspc
+Xfa0 a0 clk x0 vdd tspc
+Xfb0 b0 clk y0 vdd tspc
+Xfa1 a1 clk x1 vdd tspc
+Xfb1 b1 clk y1 vdd tspc
+Xfa2 a2 clk x2 vdd tspc
+Xfb2 b2 clk y2 vdd tspc
+Xfa3 a3 clk x3 vdd tspc
+Xfb3 b3 clk y3 vdd tspc
+Xg0 x0 y0 gn0 vdd nand2
+Xt0 x0 y0 tn0 vdd nor2_t
+Xp0_ia x0 p0_an vdd inv_x15
+Xp0_ib y0 p0_bn vdd inv_x15
+Xp0_x x0 y0 p0_an p0_bn p0 vdd aoi22
+Xg1 x1 y1 gn1 vdd nand2
+Xt1 x1 y1 tn1 vdd nor2_t
+Xp1_ia x1 p1_an vdd inv_x15
+Xp1_ib y1 p1_bn vdd inv_x15
+Xp1_x x1 y1 p1_an p1_bn p1 vdd aoi22
+Xg2 x2 y2 gn2 vdd nand2
+Xt2 x2 y2 tn2 vdd nor2_t
+Xp2_ia x2 p2_an vdd inv_x15
+Xp2_ib y2 p2_bn vdd inv_x15
+Xp2_x x2 y2 p2_an p2_bn p2 vdd aoi22
+Xg3 x3 y3 gn3 vdd nand2
+Xt3 x3 y3 tn3 vdd nor2_t
+Xp3_ia x3 p3_an vdd inv_x15
+Xp3_ib y3 p3_bn vdd inv_x15
+Xp3_x x3 y3 p3_an p3_bn p3 vdd aoi22
+Xcn0 c0 cn0 vdd inv_x2
+Xc1 tn0 cn0 gn0 c1 vdd oai21
+Xg01 tn1 gn0 gn1 g01 vdd oai21
+Xt01 tn1 tn0 t01 vdd nor2_o
+Xg21 tn2 gn1 gn2 g21 vdd oai21
+Xt21 tn2 tn1 t21 vdd nor2_o
+Xg23 tn3 gn2 gn3 g23 vdd oai21
+Xt23 tn3 tn2 t23 vdd nor2_o
+Xc2n t01 c0 g01 c2n vdd aoi21
+Xc3n t21 c1 g21 c3n vdd aoi21
+Xc4na g23 t23 g01 t23 t01 c0 c4n vdd aoi321h
+Xc4nb g23 t23 g01 t23 t01 c0 c4n vdd aoi321h
+Xc4 c4n c4 vdd inv_x2
+Xs0_ia p0 s0_an vdd inv_x15
+Xs0_ib c0 s0_bn vdd inv_x15
+Xs0_x p0 c0 s0_an s0_bn s0 vdd aoi22
+Xfs0 s0 clk q0 vdd tspc
+Xs1_ia p1 s1_an vdd inv_x15
+Xs1_ib c1 s1_bn vdd inv_x15
+Xs1_x p1 c1 s1_an s1_bn s1 vdd aoi22
+Xfs1 s1 clk q1 vdd tspc
+Xs2_ia p2 s2_an vdd inv_x15
+Xs2_ib c2n s2_bn vdd inv_x15
+Xs2_x p2 s2_bn s2_an c2n s2 vdd aoi22
+Xfs2 s2 clk q2 vdd tspc
+Xs3_ia p3 s3_an vdd inv_x15
+Xs3_ib c3n s3_bn vdd inv_x15
+Xs3_x p3 s3_bn s3_an c3n s3 vdd aoi22
+Xfs3 s3 clk q3 vdd tspc
+Xfco c4 clk qc vdd tspc
+.ends adder4sch

@@ -1,0 +1,12 @@
+* 9-transistor TSPC positive-edge flip-flop (output Q is the INVERTED data).  Stage multipliers m1,m2,m3.
+.subckt tspc d clk q vdd params: m1=2 m2=2 m3=2
+M1p1 a1 clk vdd vdd CMOSP W={m1*wp0} L={lch} AD={m1*wp0*ld} AS={m1*wp0*ld} PD={2*(m1*wp0+ld)} PS={2*(m1*wp0+ld)}
+M1p2 x d a1 vdd CMOSP W={m1*wp0} L={lch} AD={m1*wp0*ld} AS={m1*wp0*ld} PD={2*(m1*wp0+ld)} PS={2*(m1*wp0+ld)}
+M1n x d 0 0 CMOSN W={m1*wn0} L={lch} AD={m1*wn0*ld} AS={m1*wn0*ld} PD={2*(m1*wn0+ld)} PS={2*(m1*wn0+ld)}
+M2p y clk vdd vdd CMOSP W={m2*wp0} L={lch} AD={m2*wp0*ld} AS={m2*wp0*ld} PD={2*(m2*wp0+ld)} PS={2*(m2*wp0+ld)}
+M2n1 y x b2 0 CMOSN W={m2*wn0} L={lch} AD={m2*wn0*ld} AS={m2*wn0*ld} PD={2*(m2*wn0+ld)} PS={2*(m2*wn0+ld)}
+M2n2 b2 clk 0 0 CMOSN W={m2*wn0} L={lch} AD={m2*wn0*ld} AS={m2*wn0*ld} PD={2*(m2*wn0+ld)} PS={2*(m2*wn0+ld)}
+M3p q y vdd vdd CMOSP W={m3*wp0} L={lch} AD={m3*wp0*ld} AS={m3*wp0*ld} PD={2*(m3*wp0+ld)} PS={2*(m3*wp0+ld)}
+M3n1 q y b3 0 CMOSN W={m3*wn0} L={lch} AD={m3*wn0*ld} AS={m3*wn0*ld} PD={2*(m3*wn0+ld)} PS={2*(m3*wn0+ld)}
+M3n2 b3 clk 0 0 CMOSN W={m3*wn0} L={lch} AD={m3*wn0*ld} AS={m3*wn0*ld} PD={2*(m3*wn0+ld)} PS={2*(m3*wn0+ld)}
+.ends tspc

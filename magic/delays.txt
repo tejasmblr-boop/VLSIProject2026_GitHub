@@ -1,0 +1,7 @@
+cell    netlist       tpHL_ps    tpLH_ps
+inv     sch              55.1       66.1
+inv     lay              56.2       67.4
+nand2   sch              56.4       78.5
+nand2   lay              62.1       90.9
+nor2    sch              86.8       89.9
+nor2    lay              84.8       88.4

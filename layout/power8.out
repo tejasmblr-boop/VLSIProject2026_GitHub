@@ -1,0 +1,19 @@
+RESULT base8_lay_m0 power: start 0 avg current (A)= -0.00277351  power (W)= 0.00499232
+RESULT base8_lay_m0 power: start 100 avg current (A)= -0.00280776  power (W)= 0.00505397
+RESULT base8_lay_m0 power: start 200 avg current (A)= -0.00288477  power (W)= 0.00519259
+RESULT base8_sch_m0 power: start 0 avg current (A)= -0.00264238  power (W)= 0.00475628
+RESULT base8_sch_m0 power: start 100 avg current (A)= -0.00268411  power (W)= 0.00483141
+RESULT base8_sch_m0 power: start 200 avg current (A)= -0.00274918  power (W)= 0.00494852
+RESULT simd8_lay_m0 power: start 0 avg current (A)= -0.00292009  power (W)= 0.00525616
+RESULT simd8_lay_m0 power: start 100 avg current (A)= -0.00295664  power (W)= 0.00532195
+RESULT simd8_lay_m0 power: start 200 avg current (A)= -0.00304625  power (W)= 0.00548326
+RESULT simd8_lay_m1 power: start 0 avg current (A)= -0.00276966  power (W)= 0.00498539
+RESULT simd8_lay_m1 power: start 100 avg current (A)= -0.0027969  power (W)= 0.00503442
+RESULT simd8_lay_m1 power: start 200 avg current (A)= -0.00286196  power (W)= 0.00515153
+RESULT simd8_sch_m0 power: start 0 avg current (A)= -0.00278186  power (W)= 0.00500734
+RESULT simd8_sch_m0 power: start 100 avg current (A)= -0.00282613  power (W)= 0.00508703
+RESULT simd8_sch_m0 power: start 200 avg current (A)= -0.00289529  power (W)= 0.00521152
+RESULT simd8_sch_m1 power: start 0 avg current (A)= -0.00263168  power (W)= 0.00473702
+RESULT simd8_sch_m1 power: start 100 avg current (A)= -0.00266814  power (W)= 0.00480264
+RESULT simd8_sch_m1 power: start 200 avg current (A)= -0.00272328  power (W)= 0.00490191
+SEQ8_DONE

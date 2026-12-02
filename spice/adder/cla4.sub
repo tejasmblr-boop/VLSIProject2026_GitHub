@@ -1,0 +1,56 @@
+* 4-bit carry-lookahead adder core, static CMOS, 2-bit-group lookahead.  Inputs x,y,c0 (raw polarity), outputs s0..s3, c4 (true adder of its inputs).
+* Level 1 : gn_i = ~(x y) (NAND),  tn_i = ~(x + y) (NOR),  p_i = x xor y
+* Level 2 : c1 = g0 + t0 c0 ;  G01 = g1 + t1 g0, T01 = t1 t0 ;  G23, T23 ;  G21 = g2 + t2 g1, T21 = t2 t1      (OAI21 / NOR2 on active-low inputs)
+* Level 3 : c2n = ~(G01 + T01 c0) ; c3n = ~(G21 + T21 c1) ; c4n = ~(G23 + T23 G01 + T23 T01 c0)               (AOI gates)
+* Sum      : s_i = p_i xor c_i   (XOR / XNOR chosen to match the polarity of c_i)
+* Sizing multipliers (set with .param in the testbench): mg mt mx mi mo ma mc4 ms
+.subckt cla4core x0 x1 x2 x3 y0 y1 y2 y3 c0 s0 s1 s2 s3 c4 vdd
+Xg0 x0 y0 gn0 vdd nand2 params: m={mg}
+Xg1 x1 y1 gn1 vdd nand2 params: m={mg}
+Xg2 x2 y2 gn2 vdd nand2 params: m={mg}
+Xg3 x3 y3 gn3 vdd nand2 params: m={mg}
+Xt0 x0 y0 tn0 vdd nor2 params: m={mt}
+Xt1 x1 y1 tn1 vdd nor2 params: m={mt}
+Xt2 x2 y2 tn2 vdd nor2 params: m={mt}
+Xt3 x3 y3 tn3 vdd nor2 params: m={mt}
+Xp0 x0 y0 p0 vdd xor2 params: m={mx}
+Xp1 x1 y1 p1 vdd xor2 params: m={mx}
+Xp2 x2 y2 p2 vdd xor2 params: m={mx}
+Xp3 x3 y3 p3 vdd xor2 params: m={mx}
+Xcn c0 cn0 vdd inv params: m={mi}
+Xc1 tn0 cn0 gn0 c1 vdd oai21 params: m={mo}
+Xg01 tn1 gn0 gn1 g01 vdd oai21 params: m={mo}
+Xt01 tn1 tn0 t01 vdd nor2 params: m={mo}
+Xg23 tn3 gn2 gn3 g23 vdd oai21 params: m={mo}
+Xt23 tn3 tn2 t23 vdd nor2 params: m={mo}
+Xg21 tn2 gn1 gn2 g21 vdd oai21 params: m={mo}
+Xt21 tn2 tn1 t21 vdd nor2 params: m={mo}
+Xc2n t01 c0 g01 c2n vdd aoi21 params: m={ma}
+Xc3n t21 c1 g21 c3n vdd aoi21 params: m={ma}
+Xc4n g23 t23 g01 t23 t01 c0 c4n vdd aoi321 params: m={mc4}
+Xc4 c4n c4 vdd inv params: m={mi}
+Xs0 p0 c0 s0 vdd xor2 params: m={ms}
+Xs1 p1 c1 s1 vdd xor2 params: m={ms}
+Xs2 p2 c2n s2 vdd xnor2 params: m={ms}
+Xs3 p3 c3n s3 vdd xnor2 params: m={ms}
+.ends cla4core
+
+* Fig. 1(i): registered 4-bit adder.  Input TSPC registers invert the data; because a full adder is self-dual
+* (sum(~a,~b,~c) = ~sum, carry likewise) the inverting output registers return the true sum.
+.subckt adder4reg a0 a1 a2 a3 b0 b1 b2 b3 cin clk q0 q1 q2 q3 qc vdd
+Xfa0 a0 clk x0 vdd tspc params: m1={mf1} m2={mf2} m3={mfi}
+Xfa1 a1 clk x1 vdd tspc params: m1={mf1} m2={mf2} m3={mfi}
+Xfa2 a2 clk x2 vdd tspc params: m1={mf1} m2={mf2} m3={mfi}
+Xfa3 a3 clk x3 vdd tspc params: m1={mf1} m2={mf2} m3={mfi}
+Xfb0 b0 clk y0 vdd tspc params: m1={mf1} m2={mf2} m3={mfi}
+Xfb1 b1 clk y1 vdd tspc params: m1={mf1} m2={mf2} m3={mfi}
+Xfb2 b2 clk y2 vdd tspc params: m1={mf1} m2={mf2} m3={mfi}
+Xfb3 b3 clk y3 vdd tspc params: m1={mf1} m2={mf2} m3={mfi}
+Xfc  cin clk c0 vdd tspc params: m1={mf1} m2={mf2} m3={mfi}
+Xcore x0 x1 x2 x3 y0 y1 y2 y3 c0 s0 s1 s2 s3 c4 vdd cla4core
+Xfs0 s0 clk q0 vdd tspc params: m1={mf1} m2={mf2} m3={mfo}
+Xfs1 s1 clk q1 vdd tspc params: m1={mf1} m2={mf2} m3={mfo}
+Xfs2 s2 clk q2 vdd tspc params: m1={mf1} m2={mf2} m3={mfo}
+Xfs3 s3 clk q3 vdd tspc params: m1={mf1} m2={mf2} m3={mfo}
+Xfco c4 clk qc vdd tspc params: m1={mf1} m2={mf2} m3={mfo}
+.ends adder4reg

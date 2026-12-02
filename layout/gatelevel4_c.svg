@@ -1,0 +1,188 @@
+﻿<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 640' width='1000' height='640' font-family='Arial, Helvetica, sans-serif' font-size='11'>
+<rect width='1000' height='640' fill='white'/>
+<text x='500' y='18' text-anchor='middle' font-size='13' font-weight='bold' fill='#111'>Fig. G3  Sum stage and output registers: 8 INV + 4 AOI22 (XOR) + 5 TSPC registers</text>
+<path d='M 120 40 L 120 70 L 152 55 Z' fill='#fff7e6' stroke='#111' stroke-width='1.3'/>
+<circle cx='156' cy='55' r='4' fill='white' stroke='#111' stroke-width='1.3'/>
+<path d='M 106 55 L 120 55' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='103' y='59' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>p0</text>
+<path d='M 160 55 L 174 55' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='177' y='59' text-anchor='start' font-size='11' font-weight='normal' fill='#111'>p0_n</text>
+<text x='134' y='36' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xs0_ia  INV</text>
+<path d='M 120 100 L 120 130 L 152 115 Z' fill='#fff7e6' stroke='#111' stroke-width='1.3'/>
+<circle cx='156' cy='115' r='4' fill='white' stroke='#111' stroke-width='1.3'/>
+<path d='M 106 115 L 120 115' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='103' y='119' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>c0</text>
+<path d='M 160 115 L 174 115' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='177' y='119' text-anchor='start' font-size='11' font-weight='normal' fill='#111'>b0n</text>
+<text x='134' y='96' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xs0_ib  INV</text>
+<rect x='330' y='40' width='104' height='90' rx='9' fill='#f3ecff' stroke='#111' stroke-width='1.3'/>
+<circle cx='438' cy='85' r='4' fill='white' stroke='#111' stroke-width='1.3'/>
+<path d='M 316 55 L 330 55' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='313' y='59' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>p0</text>
+<path d='M 316 75 L 330 75' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='313' y='79' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>c0</text>
+<path d='M 316 95 L 330 95' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='313' y='99' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>p0_n</text>
+<path d='M 316 115 L 330 115' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='313' y='119' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>b0n</text>
+<path d='M 442 85 L 456 85' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='382' y='84' text-anchor='middle' font-size='13' font-weight='bold' fill='#111'>AOI22</text>
+<text x='382' y='99' text-anchor='middle' font-size='9.5' font-weight='normal' fill='#333'>~(a.b + c.d)</text>
+<text x='382' y='36' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xs0_x</text>
+<text x='500' y='79' text-anchor='middle' font-size='11' font-weight='bold' fill='#1f4e9a'>s0</text>
+<text x='330' y='148' text-anchor='start' font-size='10' font-weight='normal' fill='#444'>s0 = p0 XOR c0</text>
+<rect x='620' y='48' width='74' height='50' rx='4' fill='#fdeceb' stroke='#111' stroke-width='1.3'/>
+<text x='657' y='69' text-anchor='middle' font-size='12' font-weight='bold' fill='#111'>TSPC</text>
+<text x='657' y='83' text-anchor='middle' font-size='9.5' font-weight='normal' fill='#111'>register</text>
+<path d='M 620 81 l 8 4 l -8 4' fill='none' stroke='#111' stroke-width='1.1'/>
+<path d='M 606 63 L 620 63' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<path d='M 606 85 L 620 85' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='603' y='89' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>clk</text>
+<path d='M 694 73 L 708 73' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='711' y='77' text-anchor='start' font-size='11' font-weight='normal' fill='#111'>q0</text>
+<text x='657' y='44' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xfs0</text>
+<path d='M 456 85 L 560 85 L 560 63 L 606 63' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<path d='M 120 170 L 120 200 L 152 185 Z' fill='#fff7e6' stroke='#111' stroke-width='1.3'/>
+<circle cx='156' cy='185' r='4' fill='white' stroke='#111' stroke-width='1.3'/>
+<path d='M 106 185 L 120 185' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='103' y='189' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>p1</text>
+<path d='M 160 185 L 174 185' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='177' y='189' text-anchor='start' font-size='11' font-weight='normal' fill='#111'>p1_n</text>
+<text x='134' y='166' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xs1_ia  INV</text>
+<path d='M 120 230 L 120 260 L 152 245 Z' fill='#fff7e6' stroke='#111' stroke-width='1.3'/>
+<circle cx='156' cy='245' r='4' fill='white' stroke='#111' stroke-width='1.3'/>
+<path d='M 106 245 L 120 245' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='103' y='249' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>c1</text>
+<path d='M 160 245 L 174 245' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='177' y='249' text-anchor='start' font-size='11' font-weight='normal' fill='#111'>b1n</text>
+<text x='134' y='226' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xs1_ib  INV</text>
+<rect x='330' y='170' width='104' height='90' rx='9' fill='#f3ecff' stroke='#111' stroke-width='1.3'/>
+<circle cx='438' cy='215' r='4' fill='white' stroke='#111' stroke-width='1.3'/>
+<path d='M 316 185 L 330 185' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='313' y='189' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>p1</text>
+<path d='M 316 205 L 330 205' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='313' y='209' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>c1</text>
+<path d='M 316 225 L 330 225' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='313' y='229' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>p1_n</text>
+<path d='M 316 245 L 330 245' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='313' y='249' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>b1n</text>
+<path d='M 442 215 L 456 215' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='382' y='214' text-anchor='middle' font-size='13' font-weight='bold' fill='#111'>AOI22</text>
+<text x='382' y='229' text-anchor='middle' font-size='9.5' font-weight='normal' fill='#333'>~(a.b + c.d)</text>
+<text x='382' y='166' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xs1_x</text>
+<text x='500' y='209' text-anchor='middle' font-size='11' font-weight='bold' fill='#1f4e9a'>s1</text>
+<text x='330' y='278' text-anchor='start' font-size='10' font-weight='normal' fill='#444'>s1 = p1 XOR c1</text>
+<rect x='620' y='178' width='74' height='50' rx='4' fill='#fdeceb' stroke='#111' stroke-width='1.3'/>
+<text x='657' y='199' text-anchor='middle' font-size='12' font-weight='bold' fill='#111'>TSPC</text>
+<text x='657' y='213' text-anchor='middle' font-size='9.5' font-weight='normal' fill='#111'>register</text>
+<path d='M 620 211 l 8 4 l -8 4' fill='none' stroke='#111' stroke-width='1.1'/>
+<path d='M 606 193 L 620 193' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<path d='M 606 215 L 620 215' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='603' y='219' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>clk</text>
+<path d='M 694 203 L 708 203' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='711' y='207' text-anchor='start' font-size='11' font-weight='normal' fill='#111'>q1</text>
+<text x='657' y='174' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xfs1</text>
+<path d='M 456 215 L 560 215 L 560 193 L 606 193' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<path d='M 120 300 L 120 330 L 152 315 Z' fill='#fff7e6' stroke='#111' stroke-width='1.3'/>
+<circle cx='156' cy='315' r='4' fill='white' stroke='#111' stroke-width='1.3'/>
+<path d='M 106 315 L 120 315' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='103' y='319' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>p2</text>
+<path d='M 160 315 L 174 315' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='177' y='319' text-anchor='start' font-size='11' font-weight='normal' fill='#111'>p2_n</text>
+<text x='134' y='296' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xs2_ia  INV</text>
+<path d='M 120 360 L 120 390 L 152 375 Z' fill='#fff7e6' stroke='#111' stroke-width='1.3'/>
+<circle cx='156' cy='375' r='4' fill='white' stroke='#111' stroke-width='1.3'/>
+<path d='M 106 375 L 120 375' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='103' y='379' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>c2n</text>
+<path d='M 160 375 L 174 375' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='177' y='379' text-anchor='start' font-size='11' font-weight='normal' fill='#111'>c2</text>
+<text x='134' y='356' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xs2_ib  INV</text>
+<rect x='330' y='300' width='104' height='90' rx='9' fill='#f3ecff' stroke='#111' stroke-width='1.3'/>
+<circle cx='438' cy='345' r='4' fill='white' stroke='#111' stroke-width='1.3'/>
+<path d='M 316 315 L 330 315' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='313' y='319' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>p2</text>
+<path d='M 316 335 L 330 335' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='313' y='339' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>c2</text>
+<path d='M 316 355 L 330 355' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='313' y='359' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>p2_n</text>
+<path d='M 316 375 L 330 375' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='313' y='379' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>c2n</text>
+<path d='M 442 345 L 456 345' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='382' y='344' text-anchor='middle' font-size='13' font-weight='bold' fill='#111'>AOI22</text>
+<text x='382' y='359' text-anchor='middle' font-size='9.5' font-weight='normal' fill='#333'>~(a.b + c.d)</text>
+<text x='382' y='296' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xs2_x</text>
+<text x='500' y='339' text-anchor='middle' font-size='11' font-weight='bold' fill='#1f4e9a'>s2</text>
+<text x='330' y='408' text-anchor='start' font-size='10' font-weight='normal' fill='#444'>s2 = p2 XOR c2 (uses the inverted carry c2n)</text>
+<rect x='620' y='308' width='74' height='50' rx='4' fill='#fdeceb' stroke='#111' stroke-width='1.3'/>
+<text x='657' y='329' text-anchor='middle' font-size='12' font-weight='bold' fill='#111'>TSPC</text>
+<text x='657' y='343' text-anchor='middle' font-size='9.5' font-weight='normal' fill='#111'>register</text>
+<path d='M 620 341 l 8 4 l -8 4' fill='none' stroke='#111' stroke-width='1.1'/>
+<path d='M 606 323 L 620 323' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<path d='M 606 345 L 620 345' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='603' y='349' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>clk</text>
+<path d='M 694 333 L 708 333' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='711' y='337' text-anchor='start' font-size='11' font-weight='normal' fill='#111'>q2</text>
+<text x='657' y='304' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xfs2</text>
+<path d='M 456 345 L 560 345 L 560 323 L 606 323' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<path d='M 120 430 L 120 460 L 152 445 Z' fill='#fff7e6' stroke='#111' stroke-width='1.3'/>
+<circle cx='156' cy='445' r='4' fill='white' stroke='#111' stroke-width='1.3'/>
+<path d='M 106 445 L 120 445' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='103' y='449' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>p3</text>
+<path d='M 160 445 L 174 445' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='177' y='449' text-anchor='start' font-size='11' font-weight='normal' fill='#111'>p3_n</text>
+<text x='134' y='426' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xs3_ia  INV</text>
+<path d='M 120 490 L 120 520 L 152 505 Z' fill='#fff7e6' stroke='#111' stroke-width='1.3'/>
+<circle cx='156' cy='505' r='4' fill='white' stroke='#111' stroke-width='1.3'/>
+<path d='M 106 505 L 120 505' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='103' y='509' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>c3n</text>
+<path d='M 160 505 L 174 505' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='177' y='509' text-anchor='start' font-size='11' font-weight='normal' fill='#111'>c3</text>
+<text x='134' y='486' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xs3_ib  INV</text>
+<rect x='330' y='430' width='104' height='90' rx='9' fill='#f3ecff' stroke='#111' stroke-width='1.3'/>
+<circle cx='438' cy='475' r='4' fill='white' stroke='#111' stroke-width='1.3'/>
+<path d='M 316 445 L 330 445' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='313' y='449' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>p3</text>
+<path d='M 316 465 L 330 465' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='313' y='469' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>c3</text>
+<path d='M 316 485 L 330 485' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='313' y='489' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>p3_n</text>
+<path d='M 316 505 L 330 505' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='313' y='509' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>c3n</text>
+<path d='M 442 475 L 456 475' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='382' y='474' text-anchor='middle' font-size='13' font-weight='bold' fill='#111'>AOI22</text>
+<text x='382' y='489' text-anchor='middle' font-size='9.5' font-weight='normal' fill='#333'>~(a.b + c.d)</text>
+<text x='382' y='426' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xs3_x</text>
+<text x='500' y='469' text-anchor='middle' font-size='11' font-weight='bold' fill='#1f4e9a'>s3</text>
+<text x='330' y='538' text-anchor='start' font-size='10' font-weight='normal' fill='#444'>s3 = p3 XOR c3 (uses the inverted carry c3n)</text>
+<rect x='620' y='438' width='74' height='50' rx='4' fill='#fdeceb' stroke='#111' stroke-width='1.3'/>
+<text x='657' y='459' text-anchor='middle' font-size='12' font-weight='bold' fill='#111'>TSPC</text>
+<text x='657' y='473' text-anchor='middle' font-size='9.5' font-weight='normal' fill='#111'>register</text>
+<path d='M 620 471 l 8 4 l -8 4' fill='none' stroke='#111' stroke-width='1.1'/>
+<path d='M 606 453 L 620 453' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<path d='M 606 475 L 620 475' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='603' y='479' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>clk</text>
+<path d='M 694 463 L 708 463' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='711' y='467' text-anchor='start' font-size='11' font-weight='normal' fill='#111'>q3</text>
+<text x='657' y='434' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xfs3</text>
+<path d='M 456 475 L 560 475 L 560 453 L 606 453' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<path d='M 120 560 L 120 590 L 152 575 Z' fill='#fff7e6' stroke='#111' stroke-width='1.3'/>
+<circle cx='156' cy='575' r='4' fill='white' stroke='#111' stroke-width='1.3'/>
+<path d='M 106 575 L 120 575' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='103' y='579' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>c4n</text>
+<path d='M 160 575 L 174 575' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='134' y='556' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xc4  (also in Fig. G2)</text>
+<text x='400' y='570' text-anchor='middle' font-size='11' font-weight='bold' fill='#1f4e9a'>c4</text>
+<rect x='620' y='548' width='74' height='50' rx='4' fill='#fdeceb' stroke='#111' stroke-width='1.3'/>
+<text x='657' y='569' text-anchor='middle' font-size='12' font-weight='bold' fill='#111'>TSPC</text>
+<text x='657' y='583' text-anchor='middle' font-size='9.5' font-weight='normal' fill='#111'>register</text>
+<path d='M 620 581 l 8 4 l -8 4' fill='none' stroke='#111' stroke-width='1.1'/>
+<path d='M 606 563 L 620 563' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<path d='M 606 585 L 620 585' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='603' y='589' text-anchor='end' font-size='11' font-weight='normal' fill='#111'>clk</text>
+<path d='M 694 573 L 708 573' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='711' y='577' text-anchor='start' font-size='11' font-weight='normal' fill='#111'>qc</text>
+<text x='657' y='544' text-anchor='middle' font-size='9' font-weight='normal' fill='#666'>Xfco</text>
+<path d='M 176 575 L 560 575 L 560 563 L 606 563' fill='none' stroke='#1f4e9a' stroke-width='1.3'/>
+<text x='500' y='625' text-anchor='middle' font-size='11' font-weight='normal' fill='#555'>p_i from Fig. G1; c0, c1, c2n, c3n, c4n from Fig. G2.  q0..q3, qc are the registered outputs (s0..s3, cout).  Nets with the same name are connected.</text>
+</svg>
+

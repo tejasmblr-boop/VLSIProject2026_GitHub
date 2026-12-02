@@ -1,0 +1,18 @@
+# Pmod C : the 8 sum bits
+set_property -dict {PACKAGE_PIN T6 IOSTANDARD LVCMOS33} [get_ports {pm_sum[0]}]
+set_property -dict {PACKAGE_PIN T5 IOSTANDARD LVCMOS33} [get_ports {pm_sum[1]}]
+set_property -dict {PACKAGE_PIN R5 IOSTANDARD LVCMOS33} [get_ports {pm_sum[2]}]
+set_property -dict {PACKAGE_PIN T4 IOSTANDARD LVCMOS33} [get_ports {pm_sum[3]}]
+set_property -dict {PACKAGE_PIN R7 IOSTANDARD LVCMOS33} [get_ports {pm_sum[4]}]
+set_property -dict {PACKAGE_PIN R6 IOSTANDARD LVCMOS33} [get_ports {pm_sum[5]}]
+set_property -dict {PACKAGE_PIN P6 IOSTANDARD LVCMOS33} [get_ports {pm_sum[6]}]
+set_property -dict {PACKAGE_PIN P5 IOSTANDARD LVCMOS33} [get_ports {pm_sum[7]}]
+# Pmod B : probe points
+set_property -dict {PACKAGE_PIN B15 IOSTANDARD LVCMOS33} [get_ports pm_cout_lo]
+set_property -dict {PACKAGE_PIN A15 IOSTANDARD LVCMOS33} [get_ports pm_cout]
+set_property -dict {PACKAGE_PIN B16 IOSTANDARD LVCMOS33} [get_ports pm_sum3]
+set_property -dict {PACKAGE_PIN A16 IOSTANDARD LVCMOS33} [get_ports pm_sum7]
+set_property -dict {PACKAGE_PIN B17 IOSTANDARD LVCMOS33} [get_ports pm_cout_lo_comb]
+set_property -dict {PACKAGE_PIN A17 IOSTANDARD LVCMOS33} [get_ports pm_clk]
+set_property -dict {PACKAGE_PIN C17 IOSTANDARD LVCMOS33} [get_ports pm_cin]
+set_property -dict {PACKAGE_PIN B18 IOSTANDARD LVCMOS33} [get_ports pm_cout_comb]

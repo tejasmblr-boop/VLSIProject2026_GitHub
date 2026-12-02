@@ -1,0 +1,95 @@
+* generated from gen.tcl specs (integer-lambda widths, L=0.18u)
+.subckt inv_x2 a y vdd
+Mn1 0 a y 0 CMOSN W=0.900u L=0.18u AD=0.4500p AS=0.4500p PD=2.800u PS=2.800u
+Mp2 vdd a y vdd CMOSP W=1.800u L=0.18u AD=0.9000p AS=0.9000p PD=4.600u PS=4.600u
+.ends inv_x2
+
+.subckt inv_x15 a y vdd
+Mn1 0 a y 0 CMOSN W=0.720u L=0.18u AD=0.3600p AS=0.3600p PD=2.440u PS=2.440u
+Mp2 vdd a y vdd CMOSP W=1.350u L=0.18u AD=0.6750p AS=0.6750p PD=3.700u PS=3.700u
+.ends inv_x15
+
+.subckt nand2 a b y vdd
+Mn1 0 a m 0 CMOSN W=1.350u L=0.18u AD=0.6750p AS=0.6750p PD=3.700u PS=3.700u
+Mp2 vdd a y vdd CMOSP W=1.350u L=0.18u AD=0.6750p AS=0.6750p PD=3.700u PS=3.700u
+Mn3 m b y 0 CMOSN W=1.350u L=0.18u AD=0.6750p AS=0.6750p PD=3.700u PS=3.700u
+Mp4 vdd b y vdd CMOSP W=1.350u L=0.18u AD=0.6750p AS=0.6750p PD=3.700u PS=3.700u
+.ends nand2
+
+.subckt nand2_g a b y vdd
+Mn1 0 a m 0 CMOSN W=1.800u L=0.18u AD=0.9000p AS=0.9000p PD=4.600u PS=4.600u
+Mp2 vdd a y vdd CMOSP W=1.800u L=0.18u AD=0.9000p AS=0.9000p PD=4.600u PS=4.600u
+Mn3 m b y 0 CMOSN W=1.800u L=0.18u AD=0.9000p AS=0.9000p PD=4.600u PS=4.600u
+Mp4 vdd b y vdd CMOSP W=1.800u L=0.18u AD=0.9000p AS=0.9000p PD=4.600u PS=4.600u
+.ends nand2_g
+
+.subckt nor2_t a b y vdd
+Mn1 0 a y 0 CMOSN W=0.720u L=0.18u AD=0.3600p AS=0.3600p PD=2.440u PS=2.440u
+Mp2 vdd a m vdd CMOSP W=2.700u L=0.18u AD=1.3500p AS=1.3500p PD=6.400u PS=6.400u
+Mn3 0 b y 0 CMOSN W=0.720u L=0.18u AD=0.3600p AS=0.3600p PD=2.440u PS=2.440u
+Mp4 m b y vdd CMOSP W=2.700u L=0.18u AD=1.3500p AS=1.3500p PD=6.400u PS=6.400u
+.ends nor2_t
+
+.subckt nor2_o a b y vdd
+Mn1 0 a y 0 CMOSN W=0.900u L=0.18u AD=0.4500p AS=0.4500p PD=2.800u PS=2.800u
+Mp2 vdd a m vdd CMOSP W=3.600u L=0.18u AD=1.8000p AS=1.8000p PD=8.200u PS=8.200u
+Mn3 0 b y 0 CMOSN W=0.900u L=0.18u AD=0.4500p AS=0.4500p PD=2.800u PS=2.800u
+Mp4 m b y vdd CMOSP W=3.600u L=0.18u AD=1.8000p AS=1.8000p PD=8.200u PS=8.200u
+.ends nor2_o
+
+.subckt aoi21 a b c y vdd
+Mn1 y a n1 0 CMOSN W=1.800u L=0.18u AD=0.9000p AS=0.9000p PD=4.600u PS=4.600u
+Mp2 vdd a p1 vdd CMOSP W=3.600u L=0.18u AD=1.8000p AS=1.8000p PD=8.200u PS=8.200u
+Mn3 n1 b 0 0 CMOSN W=1.800u L=0.18u AD=0.9000p AS=0.9000p PD=4.600u PS=4.600u
+Mp4 vdd b p1 vdd CMOSP W=3.600u L=0.18u AD=1.8000p AS=1.8000p PD=8.200u PS=8.200u
+Mn5 y c 0 0 CMOSN W=0.900u L=0.18u AD=0.4500p AS=0.4500p PD=2.800u PS=2.800u
+Mp6 p1 c y vdd CMOSP W=3.600u L=0.18u AD=1.8000p AS=1.8000p PD=8.200u PS=8.200u
+.ends aoi21
+
+.subckt oai21 a b c y vdd
+Mn1 y a n1 0 CMOSN W=1.800u L=0.18u AD=0.9000p AS=0.9000p PD=4.600u PS=4.600u
+Mp2 vdd a p1 vdd CMOSP W=3.600u L=0.18u AD=1.8000p AS=1.8000p PD=8.200u PS=8.200u
+Mn3 y b n1 0 CMOSN W=1.800u L=0.18u AD=0.9000p AS=0.9000p PD=4.600u PS=4.600u
+Mp4 p1 b y vdd CMOSP W=3.600u L=0.18u AD=1.8000p AS=1.8000p PD=8.200u PS=8.200u
+Mn5 n1 c 0 0 CMOSN W=1.800u L=0.18u AD=0.9000p AS=0.9000p PD=4.600u PS=4.600u
+Mp6 vdd c y vdd CMOSP W=1.800u L=0.18u AD=0.9000p AS=0.9000p PD=4.600u PS=4.600u
+.ends oai21
+
+.subckt aoi22 a b c d y vdd
+Mn1 y a n1 0 CMOSN W=1.350u L=0.18u AD=0.6750p AS=0.6750p PD=3.700u PS=3.700u
+Mp2 vdd a p1 vdd CMOSP W=2.700u L=0.18u AD=1.3500p AS=1.3500p PD=6.400u PS=6.400u
+Mn3 n1 b 0 0 CMOSN W=1.350u L=0.18u AD=0.6750p AS=0.6750p PD=3.700u PS=3.700u
+Mp4 vdd b p1 vdd CMOSP W=2.700u L=0.18u AD=1.3500p AS=1.3500p PD=6.400u PS=6.400u
+Mn5 y c n4 0 CMOSN W=1.350u L=0.18u AD=0.6750p AS=0.6750p PD=3.700u PS=3.700u
+Mp6 p1 c y vdd CMOSP W=2.700u L=0.18u AD=1.3500p AS=1.3500p PD=6.400u PS=6.400u
+Mn7 n4 d 0 0 CMOSN W=1.350u L=0.18u AD=0.6750p AS=0.6750p PD=3.700u PS=3.700u
+Mp8 p1 d y vdd CMOSP W=2.700u L=0.18u AD=1.3500p AS=1.3500p PD=6.400u PS=6.400u
+.ends aoi22
+
+.subckt aoi321h a b c d e f y vdd
+Mn1 y a 0 0 CMOSN W=0.450u L=0.18u AD=0.2250p AS=0.2250p PD=1.900u PS=1.900u
+Mp2 vdd a p1 vdd CMOSP W=2.700u L=0.18u AD=1.3500p AS=1.3500p PD=6.400u PS=6.400u
+Mn3 y b n2 0 CMOSN W=0.900u L=0.18u AD=0.4500p AS=0.4500p PD=2.800u PS=2.800u
+Mp4 p1 b p2 vdd CMOSP W=2.700u L=0.18u AD=1.3500p AS=1.3500p PD=6.400u PS=6.400u
+Mn5 n2 c 0 0 CMOSN W=0.900u L=0.18u AD=0.4500p AS=0.4500p PD=2.800u PS=2.800u
+Mp6 p1 c p2 vdd CMOSP W=2.700u L=0.18u AD=1.3500p AS=1.3500p PD=6.400u PS=6.400u
+Mn7 y d n5 0 CMOSN W=1.350u L=0.18u AD=0.6750p AS=0.6750p PD=3.700u PS=3.700u
+Mp8 p2 d y vdd CMOSP W=2.700u L=0.18u AD=1.3500p AS=1.3500p PD=6.400u PS=6.400u
+Mn9 n5 e n6 0 CMOSN W=1.350u L=0.18u AD=0.6750p AS=0.6750p PD=3.700u PS=3.700u
+Mp10 p2 e y vdd CMOSP W=2.700u L=0.18u AD=1.3500p AS=1.3500p PD=6.400u PS=6.400u
+Mn11 n6 f 0 0 CMOSN W=1.350u L=0.18u AD=0.6750p AS=0.6750p PD=3.700u PS=3.700u
+Mp12 p2 f y vdd CMOSP W=2.700u L=0.18u AD=1.3500p AS=1.3500p PD=6.400u PS=6.400u
+.ends aoi321h
+
+.subckt tspc d clk q vdd
+Mn1 b2 clk 0 0 CMOSN W=1.350u L=0.18u AD=0.6750p AS=0.6750p PD=3.700u PS=3.700u
+Mp2 vdd clk a1 vdd CMOSP W=1.350u L=0.18u AD=0.6750p AS=0.6750p PD=3.700u PS=3.700u
+Mn3 b3 clk 0 0 CMOSN W=1.800u L=0.18u AD=0.9000p AS=0.9000p PD=4.600u PS=4.600u
+Mp4 vdd clk y vdd CMOSP W=2.700u L=0.18u AD=1.3500p AS=1.3500p PD=6.400u PS=6.400u
+Mn5 x d 0 0 CMOSN W=0.720u L=0.18u AD=0.3600p AS=0.3600p PD=2.440u PS=2.440u
+Mp6 a1 d x vdd CMOSP W=1.350u L=0.18u AD=0.6750p AS=0.6750p PD=3.700u PS=3.700u
+Mn7 y x b2 0 CMOSN W=1.350u L=0.18u AD=0.6750p AS=0.6750p PD=3.700u PS=3.700u
+Mn8 q y b3 0 CMOSN W=1.800u L=0.18u AD=0.9000p AS=0.9000p PD=4.600u PS=4.600u
+Mp9 vdd y q vdd CMOSP W=3.600u L=0.18u AD=1.8000p AS=1.8000p PD=8.200u PS=8.200u
+.ends tspc
+

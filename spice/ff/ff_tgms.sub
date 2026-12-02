@@ -1,0 +1,22 @@
+* Pure SPICE sub-circuit (NGSPICE).  Sizes come from .param wn wp fwn fwp lch ld in the testbench.
+* Static transmission-gate master-slave positive-edge D flip-flop (non-inverting), 26 transistors incl. local clock inverter
+.subckt tgms d clk q vdd
+Mckn clkb clk 0 0 CMOSN W={wn} L={lch} AD={wn*ld} AS={wn*ld} PD={2*(wn+ld)} PS={2*(wn+ld)}
+Mckp clkb clk vdd vdd CMOSP W={wp} L={lch} AD={wp*ld} AS={wp*ld} PD={2*(wp+ld)} PS={2*(wp+ld)}
+Man d clkb n1 0 CMOSN W={wn} L={lch} AD={wn*ld} AS={wn*ld} PD={2*(wn+ld)} PS={2*(wn+ld)}
+Map d clk n1 vdd CMOSP W={wp} L={lch} AD={wp*ld} AS={wp*ld} PD={2*(wp+ld)} PS={2*(wp+ld)}
+Mi1n n2 n1 0 0 CMOSN W={wn} L={lch} AD={wn*ld} AS={wn*ld} PD={2*(wn+ld)} PS={2*(wn+ld)}
+Mi1p n2 n1 vdd vdd CMOSP W={wp} L={lch} AD={wp*ld} AS={wp*ld} PD={2*(wp+ld)} PS={2*(wp+ld)}
+Mf1n n2f n2 0 0 CMOSN W={fwn} L={lch} AD={fwn*ld} AS={fwn*ld} PD={2*(fwn+ld)} PS={2*(fwn+ld)}
+Mf1p n2f n2 vdd vdd CMOSP W={fwp} L={lch} AD={fwp*ld} AS={fwp*ld} PD={2*(fwp+ld)} PS={2*(fwp+ld)}
+Mbn n2f clk n1 0 CMOSN W={fwn} L={lch} AD={fwn*ld} AS={fwn*ld} PD={2*(fwn+ld)} PS={2*(fwn+ld)}
+Mbp n2f clkb n1 vdd CMOSP W={fwp} L={lch} AD={fwp*ld} AS={fwp*ld} PD={2*(fwp+ld)} PS={2*(fwp+ld)}
+Mcn n2 clk n3 0 CMOSN W={wn} L={lch} AD={wn*ld} AS={wn*ld} PD={2*(wn+ld)} PS={2*(wn+ld)}
+Mcp n2 clkb n3 vdd CMOSP W={wp} L={lch} AD={wp*ld} AS={wp*ld} PD={2*(wp+ld)} PS={2*(wp+ld)}
+Mi2n q n3 0 0 CMOSN W={wn} L={lch} AD={wn*ld} AS={wn*ld} PD={2*(wn+ld)} PS={2*(wn+ld)}
+Mi2p q n3 vdd vdd CMOSP W={wp} L={lch} AD={wp*ld} AS={wp*ld} PD={2*(wp+ld)} PS={2*(wp+ld)}
+Mf2n qf q 0 0 CMOSN W={fwn} L={lch} AD={fwn*ld} AS={fwn*ld} PD={2*(fwn+ld)} PS={2*(fwn+ld)}
+Mf2p qf q vdd vdd CMOSP W={fwp} L={lch} AD={fwp*ld} AS={fwp*ld} PD={2*(fwp+ld)} PS={2*(fwp+ld)}
+Mddn qf clkb n3 0 CMOSN W={fwn} L={lch} AD={fwn*ld} AS={fwn*ld} PD={2*(fwn+ld)} PS={2*(fwn+ld)}
+Mddp qf clk n3 vdd CMOSP W={fwp} L={lch} AD={fwp*ld} AS={fwp*ld} PD={2*(fwp+ld)} PS={2*(fwp+ld)}
+.ends tgms

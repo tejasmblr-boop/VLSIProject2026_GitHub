@@ -1,0 +1,22 @@
+magic
+tech scmos
+timestamp 1794549199
+<< checkpaint >>
+rect -73 -69 75 97
+<< ntransistor >>
+rect 0 10 2 20
+<< ndiffusion >>
+rect -6 14 0 20
+rect -2 10 0 14
+rect 2 10 8 20
+<< ndcontact >>
+rect -6 10 -2 14
+<< polysilicon >>
+rect 0 20 2 30
+rect 0 2 2 10
+<< polycontact >>
+rect -2 -2 2 2
+<< labels >>
+rlabel metal1 0 0 1 1 0 PA
+rlabel metal1 -5 11 -4 12 0 DD
+<< end >>

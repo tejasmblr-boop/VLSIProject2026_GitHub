@@ -1,0 +1,49 @@
+=== 1. flip-flop comparison (TG master-slave vs TSPC) ===
+-- tgms
+tgms inverting? (1=yes): 0
+RESULT tgms tcq_LH_s 9.70119E-11
+RESULT tgms tcq_HL_s 1.28592E-10
+RESULT tgms delta_star_rise (s) -4.95118E-11
+RESULT tgms delta_star_fall (s) -3.36913E-11
+RESULT tgms power_avg_500MHz (W) 7.75042E-05
+-- tspc
+tspc inverting? (1=yes): 1
+RESULT tspc tcq_LH_s 9.70366E-11
+RESULT tspc tcq_HL_s 4.43944E-11
+RESULT tspc delta_star_rise (s) 1.37696E-11
+RESULT tspc delta_star_fall (s) 1.08397E-11
+RESULT tspc power_avg_500MHz (W) 3.61799E-05
+=== 2. functional test of the registered 4-bit adder, all 512 vectors, T = 1 ns (error windows must be 0) ===
+RESULT chunk start 0 : error windows = 0
+RESULT chunk start 128 : error windows = 0
+RESULT chunk start 256 : error windows = 0
+RESULT chunk start 384 : error windows = 0
+=== 3. maximum clock frequency scan (all 512 vectors per period) ===
+RESULT T= 7.3e-10 chunk 0 error_windows=  0
+RESULT T= 7.3e-10 chunk 128 error_windows=  0
+RESULT T= 7.3e-10 chunk 256 error_windows=  0
+RESULT T= 7.3e-10 chunk 384 error_windows=  0
+RESULT T= 7.2e-10 chunk 0 error_windows=  0
+RESULT T= 7.2e-10 chunk 128 error_windows=  0
+RESULT T= 7.2e-10 chunk 256 error_windows=  0
+RESULT T= 7.2e-10 chunk 384 error_windows=  0
+RESULT T= 7.1e-10 chunk 0 error_windows=  0
+RESULT T= 7.1e-10 chunk 128 error_windows=  0
+RESULT T= 7.1e-10 chunk 256 error_windows=  0
+RESULT T= 7.1e-10 chunk 384 error_windows=  0
+RESULT T= 7.0e-10 chunk 0 error_windows=  0
+RESULT T= 7.0e-10 chunk 128 error_windows=  0
+RESULT T= 7.0e-10 chunk 256 error_windows=  0.991071
+RESULT T= 7.0e-10 chunk 384 error_windows=  0
+=== 4. worst-case propagation delay of the adder core ===
+RESULT A=1111_B=0000_C0_0to1 : s0 s1 s2 s3 c4 delay in s = 1.31022E-10 3.00927E-10 3.04551E-10 4.75037E-10 2.39951E-10
+RESULT A=1111_B=0000_C0_1to0 : s0 s1 s2 s3 c4 delay in s = 8.62565E-11 2.68434E-10 2.67175E-10 4.46833E-10 1.68674E-10
+RESULT A=0000_B=1111_C0_0to1 : s0 s1 s2 s3 c4 delay in s = 1.31061E-10 3.00915E-10 3.0453E-10 4.75015E-10 2.39916E-10
+RESULT A=0000_B=1111_C0_1to0 : s0 s1 s2 s3 c4 delay in s = 8.62047E-11 2.68425E-10 2.6715E-10 4.46826E-10 1.68658E-10
+RESULT A0_toggles_B=1111_C0=0 : s0 s1 s2 s3 c4 delay in s = 2.47047E-10 3.80889E-10 5.31638E-10 5.54835E-10 4.55924E-10
+RESULT A=1111_B0_toggles_C0=0 : s0 s1 s2 s3 c4 delay in s = 2.5345E-10 3.69816E-10 5.2057E-10 5.43864E-10 4.44785E-10
+=== 5. average power at T = 0.72 ns ===
+RESULT power: vectors from n= 0  average supply current (A)= -0.00123918  power (W)= 0.00223052
+RESULT power: vectors from n= 200  average supply current (A)= -0.00114299  power (W)= 0.00205739
+RESULT power: vectors from n= 400  average supply current (A)= -0.00113156  power (W)= 0.00203681
+=== 6. plots (PostScript -> PNG via ghostscript) ===

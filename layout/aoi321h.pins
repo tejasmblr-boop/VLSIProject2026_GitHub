@@ -1,0 +1,8 @@
+cell aoi321h width 96 height 168 cols 7 empty 1
+pin A A 12 -12
+pin B B 24 -12
+pin C C 36 -12
+pin D D 60 -12
+pin E E 72 -12
+pin F F 84 -12
+pin Y Y 72 60

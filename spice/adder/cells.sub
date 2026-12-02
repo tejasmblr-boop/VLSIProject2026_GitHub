@@ -1,0 +1,90 @@
+* Static CMOS cell library.  Output pin is y.  m = drive multiplier.  Global params: wn0 wp0 lch ld.
+* Pull-down networks as listed, pull-up = dual; device width = m * (longest series path) * unit width.
+.subckt inv a y vdd params: m=1
+Mn1 y a 0 0 CMOSN W={m*1*wn0} L={lch} AD={m*1*wn0*ld} AS={m*1*wn0*ld} PD={2*(m*1*wn0+ld)} PS={2*(m*1*wn0+ld)}
+Mp1 vdd a y vdd CMOSP W={m*1*wp0} L={lch} AD={m*1*wp0*ld} AS={m*1*wp0*ld} PD={2*(m*1*wp0+ld)} PS={2*(m*1*wp0+ld)}
+.ends inv
+.subckt nand2 a b y vdd params: m=1
+Mn2 y a ni1 0 CMOSN W={m*2*wn0} L={lch} AD={m*2*wn0*ld} AS={m*2*wn0*ld} PD={2*(m*2*wn0+ld)} PS={2*(m*2*wn0+ld)}
+Mn3 ni1 b 0 0 CMOSN W={m*2*wn0} L={lch} AD={m*2*wn0*ld} AS={m*2*wn0*ld} PD={2*(m*2*wn0+ld)} PS={2*(m*2*wn0+ld)}
+Mp1 vdd a y vdd CMOSP W={m*1*wp0} L={lch} AD={m*1*wp0*ld} AS={m*1*wp0*ld} PD={2*(m*1*wp0+ld)} PS={2*(m*1*wp0+ld)}
+Mp2 vdd b y vdd CMOSP W={m*1*wp0} L={lch} AD={m*1*wp0*ld} AS={m*1*wp0*ld} PD={2*(m*1*wp0+ld)} PS={2*(m*1*wp0+ld)}
+.ends nand2
+.subckt nor2 a b y vdd params: m=1
+Mn1 y a 0 0 CMOSN W={m*1*wn0} L={lch} AD={m*1*wn0*ld} AS={m*1*wn0*ld} PD={2*(m*1*wn0+ld)} PS={2*(m*1*wn0+ld)}
+Mn2 y b 0 0 CMOSN W={m*1*wn0} L={lch} AD={m*1*wn0*ld} AS={m*1*wn0*ld} PD={2*(m*1*wn0+ld)} PS={2*(m*1*wn0+ld)}
+Mp2 vdd a pi1 vdd CMOSP W={m*2*wp0} L={lch} AD={m*2*wp0*ld} AS={m*2*wp0*ld} PD={2*(m*2*wp0+ld)} PS={2*(m*2*wp0+ld)}
+Mp3 pi1 b y vdd CMOSP W={m*2*wp0} L={lch} AD={m*2*wp0*ld} AS={m*2*wp0*ld} PD={2*(m*2*wp0+ld)} PS={2*(m*2*wp0+ld)}
+.ends nor2
+.subckt nor3 a b c y vdd params: m=1
+Mn1 y a 0 0 CMOSN W={m*1*wn0} L={lch} AD={m*1*wn0*ld} AS={m*1*wn0*ld} PD={2*(m*1*wn0+ld)} PS={2*(m*1*wn0+ld)}
+Mn2 y b 0 0 CMOSN W={m*1*wn0} L={lch} AD={m*1*wn0*ld} AS={m*1*wn0*ld} PD={2*(m*1*wn0+ld)} PS={2*(m*1*wn0+ld)}
+Mn3 y c 0 0 CMOSN W={m*1*wn0} L={lch} AD={m*1*wn0*ld} AS={m*1*wn0*ld} PD={2*(m*1*wn0+ld)} PS={2*(m*1*wn0+ld)}
+Mp3 vdd a pi1 vdd CMOSP W={m*3*wp0} L={lch} AD={m*3*wp0*ld} AS={m*3*wp0*ld} PD={2*(m*3*wp0+ld)} PS={2*(m*3*wp0+ld)}
+Mp4 pi1 b pi2 vdd CMOSP W={m*3*wp0} L={lch} AD={m*3*wp0*ld} AS={m*3*wp0*ld} PD={2*(m*3*wp0+ld)} PS={2*(m*3*wp0+ld)}
+Mp5 pi2 c y vdd CMOSP W={m*3*wp0} L={lch} AD={m*3*wp0*ld} AS={m*3*wp0*ld} PD={2*(m*3*wp0+ld)} PS={2*(m*3*wp0+ld)}
+.ends nor3
+.subckt oai321b a b c d e f y vdd params: m=1
+Mn3 y a ni1 0 CMOSN W={m*3*wn0} L={lch} AD={m*3*wn0*ld} AS={m*3*wn0*ld} PD={2*(m*3*wn0+ld)} PS={2*(m*3*wn0+ld)}
+Mn4 ni1 b ni2 0 CMOSN W={m*3*wn0} L={lch} AD={m*3*wn0*ld} AS={m*3*wn0*ld} PD={2*(m*3*wn0+ld)} PS={2*(m*3*wn0+ld)}
+Mn5 ni1 c ni2 0 CMOSN W={m*3*wn0} L={lch} AD={m*3*wn0*ld} AS={m*3*wn0*ld} PD={2*(m*3*wn0+ld)} PS={2*(m*3*wn0+ld)}
+Mn6 ni2 d 0 0 CMOSN W={m*3*wn0} L={lch} AD={m*3*wn0*ld} AS={m*3*wn0*ld} PD={2*(m*3*wn0+ld)} PS={2*(m*3*wn0+ld)}
+Mn7 ni2 e 0 0 CMOSN W={m*3*wn0} L={lch} AD={m*3*wn0*ld} AS={m*3*wn0*ld} PD={2*(m*3*wn0+ld)} PS={2*(m*3*wn0+ld)}
+Mn8 ni2 f 0 0 CMOSN W={m*3*wn0} L={lch} AD={m*3*wn0*ld} AS={m*3*wn0*ld} PD={2*(m*3*wn0+ld)} PS={2*(m*3*wn0+ld)}
+Mp1 vdd a y vdd CMOSP W={m*1*wp0} L={lch} AD={m*1*wp0*ld} AS={m*1*wp0*ld} PD={2*(m*1*wp0+ld)} PS={2*(m*1*wp0+ld)}
+Mp3 vdd b pi2 vdd CMOSP W={m*2*wp0} L={lch} AD={m*2*wp0*ld} AS={m*2*wp0*ld} PD={2*(m*2*wp0+ld)} PS={2*(m*2*wp0+ld)}
+Mp4 pi2 c y vdd CMOSP W={m*2*wp0} L={lch} AD={m*2*wp0*ld} AS={m*2*wp0*ld} PD={2*(m*2*wp0+ld)} PS={2*(m*2*wp0+ld)}
+Mp7 vdd d pi5 vdd CMOSP W={m*3*wp0} L={lch} AD={m*3*wp0*ld} AS={m*3*wp0*ld} PD={2*(m*3*wp0+ld)} PS={2*(m*3*wp0+ld)}
+Mp8 pi5 e pi6 vdd CMOSP W={m*3*wp0} L={lch} AD={m*3*wp0*ld} AS={m*3*wp0*ld} PD={2*(m*3*wp0+ld)} PS={2*(m*3*wp0+ld)}
+Mp9 pi6 f y vdd CMOSP W={m*3*wp0} L={lch} AD={m*3*wp0*ld} AS={m*3*wp0*ld} PD={2*(m*3*wp0+ld)} PS={2*(m*3*wp0+ld)}
+.ends oai321b
+.subckt oai21 a b c y vdd params: m=1
+Mn2 y a ni1 0 CMOSN W={m*2*wn0} L={lch} AD={m*2*wn0*ld} AS={m*2*wn0*ld} PD={2*(m*2*wn0+ld)} PS={2*(m*2*wn0+ld)}
+Mn3 y b ni1 0 CMOSN W={m*2*wn0} L={lch} AD={m*2*wn0*ld} AS={m*2*wn0*ld} PD={2*(m*2*wn0+ld)} PS={2*(m*2*wn0+ld)}
+Mn4 ni1 c 0 0 CMOSN W={m*2*wn0} L={lch} AD={m*2*wn0*ld} AS={m*2*wn0*ld} PD={2*(m*2*wn0+ld)} PS={2*(m*2*wn0+ld)}
+Mp2 vdd a pi1 vdd CMOSP W={m*2*wp0} L={lch} AD={m*2*wp0*ld} AS={m*2*wp0*ld} PD={2*(m*2*wp0+ld)} PS={2*(m*2*wp0+ld)}
+Mp3 pi1 b y vdd CMOSP W={m*2*wp0} L={lch} AD={m*2*wp0*ld} AS={m*2*wp0*ld} PD={2*(m*2*wp0+ld)} PS={2*(m*2*wp0+ld)}
+Mp4 vdd c y vdd CMOSP W={m*1*wp0} L={lch} AD={m*1*wp0*ld} AS={m*1*wp0*ld} PD={2*(m*1*wp0+ld)} PS={2*(m*1*wp0+ld)}
+.ends oai21
+.subckt aoi21 a b c y vdd params: m=1
+Mn2 y a ni1 0 CMOSN W={m*2*wn0} L={lch} AD={m*2*wn0*ld} AS={m*2*wn0*ld} PD={2*(m*2*wn0+ld)} PS={2*(m*2*wn0+ld)}
+Mn3 ni1 b 0 0 CMOSN W={m*2*wn0} L={lch} AD={m*2*wn0*ld} AS={m*2*wn0*ld} PD={2*(m*2*wn0+ld)} PS={2*(m*2*wn0+ld)}
+Mn4 y c 0 0 CMOSN W={m*1*wn0} L={lch} AD={m*1*wn0*ld} AS={m*1*wn0*ld} PD={2*(m*1*wn0+ld)} PS={2*(m*1*wn0+ld)}
+Mp2 vdd a pi1 vdd CMOSP W={m*2*wp0} L={lch} AD={m*2*wp0*ld} AS={m*2*wp0*ld} PD={2*(m*2*wp0+ld)} PS={2*(m*2*wp0+ld)}
+Mp3 vdd b pi1 vdd CMOSP W={m*2*wp0} L={lch} AD={m*2*wp0*ld} AS={m*2*wp0*ld} PD={2*(m*2*wp0+ld)} PS={2*(m*2*wp0+ld)}
+Mp4 pi1 c y vdd CMOSP W={m*2*wp0} L={lch} AD={m*2*wp0*ld} AS={m*2*wp0*ld} PD={2*(m*2*wp0+ld)} PS={2*(m*2*wp0+ld)}
+.ends aoi21
+.subckt aoi22 a b c d y vdd params: m=1
+Mn2 y a ni1 0 CMOSN W={m*2*wn0} L={lch} AD={m*2*wn0*ld} AS={m*2*wn0*ld} PD={2*(m*2*wn0+ld)} PS={2*(m*2*wn0+ld)}
+Mn3 ni1 b 0 0 CMOSN W={m*2*wn0} L={lch} AD={m*2*wn0*ld} AS={m*2*wn0*ld} PD={2*(m*2*wn0+ld)} PS={2*(m*2*wn0+ld)}
+Mn5 y c ni4 0 CMOSN W={m*2*wn0} L={lch} AD={m*2*wn0*ld} AS={m*2*wn0*ld} PD={2*(m*2*wn0+ld)} PS={2*(m*2*wn0+ld)}
+Mn6 ni4 d 0 0 CMOSN W={m*2*wn0} L={lch} AD={m*2*wn0*ld} AS={m*2*wn0*ld} PD={2*(m*2*wn0+ld)} PS={2*(m*2*wn0+ld)}
+Mp2 vdd a pi1 vdd CMOSP W={m*2*wp0} L={lch} AD={m*2*wp0*ld} AS={m*2*wp0*ld} PD={2*(m*2*wp0+ld)} PS={2*(m*2*wp0+ld)}
+Mp3 vdd b pi1 vdd CMOSP W={m*2*wp0} L={lch} AD={m*2*wp0*ld} AS={m*2*wp0*ld} PD={2*(m*2*wp0+ld)} PS={2*(m*2*wp0+ld)}
+Mp4 pi1 c y vdd CMOSP W={m*2*wp0} L={lch} AD={m*2*wp0*ld} AS={m*2*wp0*ld} PD={2*(m*2*wp0+ld)} PS={2*(m*2*wp0+ld)}
+Mp5 pi1 d y vdd CMOSP W={m*2*wp0} L={lch} AD={m*2*wp0*ld} AS={m*2*wp0*ld} PD={2*(m*2*wp0+ld)} PS={2*(m*2*wp0+ld)}
+.ends aoi22
+.subckt aoi321 a b c d e f y vdd params: m=1
+Mn1 y a 0 0 CMOSN W={m*1*wn0} L={lch} AD={m*1*wn0*ld} AS={m*1*wn0*ld} PD={2*(m*1*wn0+ld)} PS={2*(m*1*wn0+ld)}
+Mn3 y b ni2 0 CMOSN W={m*2*wn0} L={lch} AD={m*2*wn0*ld} AS={m*2*wn0*ld} PD={2*(m*2*wn0+ld)} PS={2*(m*2*wn0+ld)}
+Mn4 ni2 c 0 0 CMOSN W={m*2*wn0} L={lch} AD={m*2*wn0*ld} AS={m*2*wn0*ld} PD={2*(m*2*wn0+ld)} PS={2*(m*2*wn0+ld)}
+Mn7 y d ni5 0 CMOSN W={m*3*wn0} L={lch} AD={m*3*wn0*ld} AS={m*3*wn0*ld} PD={2*(m*3*wn0+ld)} PS={2*(m*3*wn0+ld)}
+Mn8 ni5 e ni6 0 CMOSN W={m*3*wn0} L={lch} AD={m*3*wn0*ld} AS={m*3*wn0*ld} PD={2*(m*3*wn0+ld)} PS={2*(m*3*wn0+ld)}
+Mn9 ni6 f 0 0 CMOSN W={m*3*wn0} L={lch} AD={m*3*wn0*ld} AS={m*3*wn0*ld} PD={2*(m*3*wn0+ld)} PS={2*(m*3*wn0+ld)}
+Mp3 vdd a pi1 vdd CMOSP W={m*3*wp0} L={lch} AD={m*3*wp0*ld} AS={m*3*wp0*ld} PD={2*(m*3*wp0+ld)} PS={2*(m*3*wp0+ld)}
+Mp4 pi1 b pi2 vdd CMOSP W={m*3*wp0} L={lch} AD={m*3*wp0*ld} AS={m*3*wp0*ld} PD={2*(m*3*wp0+ld)} PS={2*(m*3*wp0+ld)}
+Mp5 pi1 c pi2 vdd CMOSP W={m*3*wp0} L={lch} AD={m*3*wp0*ld} AS={m*3*wp0*ld} PD={2*(m*3*wp0+ld)} PS={2*(m*3*wp0+ld)}
+Mp6 pi2 d y vdd CMOSP W={m*3*wp0} L={lch} AD={m*3*wp0*ld} AS={m*3*wp0*ld} PD={2*(m*3*wp0+ld)} PS={2*(m*3*wp0+ld)}
+Mp7 pi2 e y vdd CMOSP W={m*3*wp0} L={lch} AD={m*3*wp0*ld} AS={m*3*wp0*ld} PD={2*(m*3*wp0+ld)} PS={2*(m*3*wp0+ld)}
+Mp8 pi2 f y vdd CMOSP W={m*3*wp0} L={lch} AD={m*3*wp0*ld} AS={m*3*wp0*ld} PD={2*(m*3*wp0+ld)} PS={2*(m*3*wp0+ld)}
+.ends aoi321
+.subckt xor2 a b y vdd params: m=1
+Xia a an vdd inv params: m={m}
+Xib b bn vdd inv params: m={m}
+Xx a b an bn y vdd aoi22 params: m={m}
+.ends xor2
+.subckt xnor2 a b y vdd params: m=1
+Xia a an vdd inv params: m={m}
+Xib b bn vdd inv params: m={m}
+Xx a bn an b y vdd aoi22 params: m={m}
+.ends xnor2

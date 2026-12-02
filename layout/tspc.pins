@@ -1,0 +1,9 @@
+cell tspc width 84 height 168 cols 6 empty 1
+pin CLK CLK 12 -12
+pin Y Y 24 -12
+pin D D 48 -12
+pin CLK_2 CLK 60 -12
+pin X X 72 -12
+pin Q Q 36 60
+pin X_T X 48 72
+pin Y_T Y 72 84

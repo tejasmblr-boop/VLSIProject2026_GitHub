@@ -1,0 +1,23 @@
+
+5. Printing statistics.
+
+=== cla4_reg ===
+
+   Number of wires:                 25
+   Number of wire bits:             65
+   Number of public wires:          17
+   Number of public wire bits:      44
+   Number of ports:                  6
+   Number of port bits:             15
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 37
+     $scopeinfo                      1
+     BUFG                            1
+     FDRE                           14
+     IBUF                           10
+     LUT3                            2
+     LUT5                            4
+     OBUF                            5
+

@@ -1,0 +1,6 @@
+*.vcd
+*.log
+.Xil/
+*.jou
+*.str
+*.pnm

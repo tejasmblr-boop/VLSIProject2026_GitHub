@@ -1,0 +1,22 @@
+start {"mg": 2, "mt": 2, "mx": 2, "mi": 2, "mo": 2, "ma": 3, "mc4": 3, "ms": 2, "mf1": 2, "mf2": 2, "mfi": 4, "mfo": 3}  Tmin=0.745 ns
+try mfi=6: Tmin=0.759 ns  (best 0.745)  reject
+try mfi=3: Tmin=0.759 ns  (best 0.745)  reject
+try mfo=4: Tmin=0.731 ns  (best 0.745)  ACCEPT
+try mo=3: Tmin=0.731 ns  (best 0.731)  reject
+try mo=1.5: Tmin=0.745 ns  (best 0.731)  reject
+try ma=4: Tmin=0.745 ns  (best 0.731)  reject
+try ma=2: Tmin=0.731 ns  (best 0.731)  ACCEPT
+try mc4=4: Tmin=0.773 ns  (best 0.731)  reject
+try mc4=2: Tmin=0.731 ns  (best 0.731)  ACCEPT
+try ms=3: Tmin=0.731 ns  (best 0.731)  reject
+try ms=1.5: Tmin=0.731 ns  (best 0.731)  ACCEPT
+try mg=3: Tmin=0.731 ns  (best 0.731)  reject
+try mg=1.5: Tmin=0.731 ns  (best 0.731)  ACCEPT
+try mt=3: Tmin=0.745 ns  (best 0.731)  reject
+try mt=1.5: Tmin=0.731 ns  (best 0.731)  ACCEPT
+try mx=3: Tmin=0.745 ns  (best 0.731)  reject
+try mx=1.5: Tmin=0.731 ns  (best 0.731)  ACCEPT
+try mf2=3: Tmin=0.717 ns  (best 0.731)  ACCEPT
+try mf1=3: Tmin=0.717 ns  (best 0.717)  reject
+try mf1=1.5: Tmin=0.703 ns  (best 0.717)  ACCEPT
+FINAL {"mg": 1.5, "mt": 1.5, "mx": 1.5, "mi": 2, "mo": 2, "ma": 2, "mc4": 2, "ms": 1.5, "mf1": 1.5, "mf2": 3, "mfi": 4, "mfo": 4}  Tmin=0.703 ns

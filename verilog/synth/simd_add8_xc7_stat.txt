@@ -1,0 +1,25 @@
+
+5. Printing statistics.
+
+=== simd_add8 ===
+
+   Number of wires:                 30
+   Number of wire bits:             82
+   Number of public wires:          19
+   Number of public wire bits:      58
+   Number of ports:                  7
+   Number of port bits:             28
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 51
+     $scopeinfo                      2
+     IBUF                           18
+     LUT3                            6
+     LUT4                            3
+     LUT5                            3
+     LUT6                            5
+     MUXF7                           3
+     MUXF8                           1
+     OBUF                           10
+

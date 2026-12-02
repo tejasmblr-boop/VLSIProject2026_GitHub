@@ -1,0 +1,3 @@
+cell inv_x15 width 24 height 168 cols 1 empty 0
+pin A A 12 -12
+pin Y Y 12 60

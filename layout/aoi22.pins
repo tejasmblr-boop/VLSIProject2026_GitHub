@@ -1,0 +1,6 @@
+cell aoi22 width 60 height 168 cols 4 empty 0
+pin A A 12 -12
+pin C C 24 -12
+pin D D 36 -12
+pin B B 48 -12
+pin Y Y 36 72

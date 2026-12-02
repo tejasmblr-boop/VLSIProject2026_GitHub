@@ -1,0 +1,22 @@
+RESULT base8_lay_m0 delays (s): sl0 sl1 sl2 sl3 sh0 sh1 sh2 sh3 c4_l =  1.23155E-10 2.89387E-10 2.96946E-10 4.63288E-10 4.68732E-10 6.37864E-10 6.41887E-10 8.10388E-10 3.43223E-10
+RESULT base8_sch_m0 delays (s): sl0 sl1 sl2 sl3 sh0 sh1 sh2 sh3 c4_l =  1.26001E-10 2.81395E-10 2.94506E-10 4.50946E-10 4.69841E-10 6.29232E-10 6.42412E-10 8.02295E-10 3.39314E-10
+RESULT simd8_lay_m0 delays (s): sl0 sl1 sl2 sl3 sh0 sh1 sh2 sh3 c4_l =  1.22806E-10 2.89297E-10 2.97496E-10 4.64855E-10 4.52473E-10 6.18365E-10 6.26807E-10 7.91119E-10 2.5375E-10
+Error: measure  d_sh0  trig(TARG) : out of interval
+Error: measure  d_sh1  trig(TARG) : out of interval
+Error: measure  d_sh2  trig(TARG) : out of interval
+Error: measure  d_sh3  trig(TARG) : out of interval
+Error: &d_sh0: no such variable.
+Error: &d_sh1: no such variable.
+Error: &d_sh2: no such variable.
+Error: &d_sh3: no such variable.
+RESULT simd8_lay_m1 delays (s): sl0 sl1 sl2 sl3 sh0 sh1 sh2 sh3 c4_l =  1.22724E-10 2.89118E-10 2.97348E-10 4.64567E-10 2.51687E-10
+RESULT simd8_sch_m0 delays (s): sl0 sl1 sl2 sl3 sh0 sh1 sh2 sh3 c4_l =  1.25916E-10 2.81266E-10 2.94402E-10 4.50817E-10 4.50972E-10 6.07767E-10 6.23515E-10 7.80753E-10 2.48807E-10
+Error: measure  d_sh0  trig(TARG) : out of interval
+Error: measure  d_sh1  trig(TARG) : out of interval
+Error: measure  d_sh2  trig(TARG) : out of interval
+Error: measure  d_sh3  trig(TARG) : out of interval
+Error: &d_sh0: no such variable.
+Error: &d_sh1: no such variable.
+Error: &d_sh2: no such variable.
+Error: &d_sh3: no such variable.
+RESULT simd8_sch_m1 delays (s): sl0 sl1 sl2 sl3 sh0 sh1 sh2 sh3 c4_l =  1.25922E-10 2.81271E-10 2.94404E-10 4.50822E-10 2.47062E-10
